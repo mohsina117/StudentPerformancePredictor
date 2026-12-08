@@ -60,7 +60,7 @@ with col1:
     failures = st.number_input(
         "Previous Academic Failures",
         min_value=0,
-        max_value=3,
+        max_value=5,
         value=0
     )
 
